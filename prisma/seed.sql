@@ -1,0 +1,2 @@
+-- Optional reference DDL matching prisma/schema.prisma.
+-- The Prisma seed script creates the records, so this file is not required for seeding.
